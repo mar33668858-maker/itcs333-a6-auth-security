@@ -1,6 +1,5 @@
 <?php
 declare(strict_types=1);
-// ITCS333 A6 starter - protected dashboard. See README rubric.
 session_start();
 
 // TODO: if the user is not logged in, redirect (302) to login.php.
